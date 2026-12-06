@@ -10,6 +10,8 @@ Updated December 6, 2026.
 
 On-device mode translates text on your device. An internet connection is needed to download a language model the first time. The app recognizes text from photos and camera frames on the device. Cloud translation and the LLM provider you configure receive the recognized text, not the image itself. Dictation uses your operating system’s speech recognition. How it processes audio depends on your device, operating system and language.
 
+The app uses Google ML Kit for on-device translation and text recognition. ML Kit does not send the source text, images, or results to Google. It may send Google technical information such as app and OS versions, an installation identifier, translation languages, processing times, and error codes. See [Google ML Kit Terms and Privacy](https://developers.google.com/ml-kit/terms).
+
 ## Remote translation
 
 In cloud mode, our server receives the text, language pair and selected model. The request can include context you entered and previous phrases if you enabled their use. The server sends the request text to the selected model provider, such as OpenAI, Anthropic or Alibaba Cloud. The provider processes it under its own terms.
